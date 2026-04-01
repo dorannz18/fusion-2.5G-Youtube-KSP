@@ -1,0 +1,181 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .wrap { padding: 20px 16px; font-family: var(--font-sans); }
+  .title-row { margin-bottom: 14px; }
+  .title-row h2 { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+  .title-row p { font-size: 11px; color: var(--color-text-secondary); margin-top: 3px; }
+  .tbl-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 10.5px; min-width: 1100px; }
+  thead th { background: #1a1a2e; color: #e8e8f0; font-weight: 500; font-size: 10px; padding: 8px 8px; text-align: left; line-height: 1.4; vertical-align: bottom; }
+  thead th:first-child { border-radius: 8px 0 0 0; }
+  thead th:last-child { border-radius: 0 8px 0 0; }
+  .section-header td { background: #f0eefc; color: #3C3489; font-weight: 500; font-size: 10px; padding: 5px 8px; border-bottom: 1px solid #e0dcf7; }
+  tbody tr { border-bottom: 0.5px solid var(--color-border-tertiary); }
+  tbody tr:hover { background: var(--color-background-secondary); }
+  td { padding: 9px 8px; vertical-align: top; color: var(--color-text-primary); line-height: 1.5; font-size: 10.5px; }
+  .pri { font-size: 12px; font-weight: 500; color: var(--color-text-secondary); text-align: center; width: 32px; }
+  .ksp { font-weight: 500; font-size: 11px; color: #26215C; width: 160px; }
+  .feature { font-size: 10px; color: var(--color-text-primary); width: 120px; }
+  .spec { font-size: 10px; color: var(--color-text-secondary); width: 140px; }
+  .insight { font-size: 10px; color: var(--color-text-secondary); width: 130px; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 99px; font-size: 9.5px; font-weight: 500; white-space: nowrap; }
+  .b-diff { background: #E1F5EE; color: #0F6E56; }
+  .b-par { background: #E6F1FB; color: #185FA5; }
+  .b-gate { background: #F1EFE8; color: #5F5E5A; }
+  .impact { display: inline-block; padding: 2px 7px; border-radius: 99px; font-size: 9.5px; font-weight: 500; }
+  .h-high { background: #FAECE7; color: #993C1D; }
+  .h-mid { background: #FAEEDA; color: #854F0B; }
+  .h-low { background: #EAF3DE; color: #3B6D11; }
+  .strategy { font-size: 10px; color: var(--color-text-secondary); width: 90px; }
+  .audience { font-size: 10px; color: var(--color-text-secondary); width: 110px; }
+  .note { font-size: 10px; color: var(--color-text-tertiary); font-style: italic; width: 120px; }
+  .footnote { margin-top: 12px; padding: 9px 12px; background: var(--color-background-secondary); border-radius: 8px; border-left: 3px solid #534AB7; font-size: 10px; color: var(--color-text-secondary); line-height: 1.6; }
+</style>
+<div class="wrap">
+  <div class="title-row">
+    <h2>Fusion KSP Matrix — Installer for SMB</h2>
+    <p>Key Selling Points · 竞争分析 · 战略优先级</p>
+  </div>
+  <div class="tbl-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th style="width:32px">优先级</th>
+        <th style="width:160px">KSP (Value for Installer)</th>
+        <th style="width:120px">Feature Suite</th>
+        <th style="width:140px">Technical Spec / Certification</th>
+        <th style="width:130px">用户洞察 (来源)</th>
+        <th style="width:80px">竞争位置</th>
+        <th style="width:90px">产品战略意图</th>
+        <th style="width:90px">对核心installer客群的影响程度</th>
+        <th style="width:110px">适用用户群</th>
+        <th style="width:120px">备注 / 表达限制</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="section-header"><td colspan="10">▸ Master KSP — Installer for SMB · 主推卖点</td></tr>
+
+      <tr>
+        <td class="pri">1</td>
+        <td class="ksp">Full 2.5G ports. Built-in controller. One Gateway does it all.</td>
+        <td class="feature">Full 2.5G Connectivity Across WAN &amp; LAN</td>
+        <td class="spec">1×2.5G WAN RJ45, 4×2.5G LAN RJ45, Multi-WAN Load Balance &amp; Failure; Built-in Controller; Quad-Core CPU; 6.30×5.12×1.18"</td>
+        <td class="insight">同价位竞品多为千兆；用户吐槽需额外购买控制器；但对MSP等更专业用户来说无用<br><span style="color:var(--color-text-tertiary)">来源：Amazon / Reddit</span></td>
+        <td><span class="badge b-diff">差异化优势</span></td>
+        <td class="strategy">高 — 品类定义</td>
+        <td><span class="impact h-mid">中</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP; HomeLab Prosumer</td>
+        <td class="note"></td>
+      </tr>
+
+      <tr>
+        <td class="pri">2</td>
+        <td class="ksp">No License Fees — Save Cost on Every Deployment</td>
+        <td class="feature">Built-in Controller with License-Free Cloud Management</td>
+        <td class="spec">Free Cloud Management (No License Fees)</td>
+        <td class="insight">用户频繁抱怨 Ubiquiti 订阅费及 Meraki 高价<br><span style="color:var(--color-text-tertiary)">来源：Reddit / YouTube</span></td>
+        <td><span class="badge b-par">几乎对等</span></td>
+        <td class="strategy">中</td>
+        <td><span class="impact h-high">高</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP</td>
+        <td class="note">尽管 Unifi 更高级安全功能要付费，但我们缺失该部分，故几乎对等</td>
+      </tr>
+
+      <tr>
+        <td class="pri">3</td>
+        <td class="ksp">Omada Seamless Connectivity — Connect Users and Sites in One Click</td>
+        <td class="feature">1. Omada Lightlink VPN — One-Click Access, No Config Required<br>2. Omada SD-WAN — Deploy Multi-Site in Minutes</td>
+        <td class="spec">One-click VPN via shareable link, auto-recognized by Omada Navi App; Full-mesh SD-WAN up to 20 sites with direct inter-site links in one click</td>
+        <td class="insight">Installer 明确痛点：VPN 搭建耗时；多站点建联耗时<br><span style="color:var(--color-text-tertiary)">来源：Reddit / YouTube</span></td>
+        <td><span class="badge b-par">对等</span></td>
+        <td class="strategy">中</td>
+        <td><span class="impact h-mid">中</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP; HomeLab Prosumer</td>
+        <td class="note"></td>
+      </tr>
+
+      <tr>
+        <td class="pri">4</td>
+        <td class="ksp">Quick Setup via Omada App over Bluetooth — No Wi-Fi Pre-Config Required</td>
+        <td class="feature">Bluetooth-Based Setup via Omada App in under 10 mins</td>
+        <td class="spec">Typical setup time under 10 minutes (via Omada App)</td>
+        <td class="insight">安装复杂度是 Installer 高频吐槽点<br><span style="color:var(--color-text-tertiary)">来源：YouTube / Amazon</span></td>
+        <td><span class="badge b-par">几乎对等</span></td>
+        <td class="strategy">高 — 战略提权（品牌长期形象）</td>
+        <td><span class="impact h-high">高</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP; HomeLab Prosumer</td>
+        <td class="note"></td>
+      </tr>
+
+      <tr>
+        <td class="pri">5</td>
+        <td class="ksp">At-a-Glance Network Status for Easy Monitoring</td>
+        <td class="feature">Built-in large touchscreen for real-time network visualization</td>
+        <td class="spec">Large 2.51" Touchscreen with real-time network status and device information</td>
+        <td class="insight">企业级网关中无此功能；HomeLab 用户对可视化诊断有兴趣<br><span style="color:var(--color-text-tertiary)">来源：YouTube / Reddit</span></td>
+        <td><span class="badge b-diff">差异化优势</span></td>
+        <td class="strategy">高 — 战略提权（品牌长期形象）</td>
+        <td><span class="impact h-low">低</span></td>
+        <td class="audience">HomeLab Prosumer</td>
+        <td class="note">要注意 Installer 和 MSP 不太在意屏幕，甚至在论坛提出批评</td>
+      </tr>
+
+      <tr>
+        <td class="pri">6</td>
+        <td class="ksp">Centralized &amp; Remote Management</td>
+        <td class="feature">Centralized &amp; Remote Management</td>
+        <td class="spec">Zero-Touch Provisioning (ZTP) &amp; Batch Configuration</td>
+        <td class="insight">MSP / IT Manager 核心痛点：出问题跑现场；批量部署难复制<br><span style="color:var(--color-text-tertiary)">来源：Reddit / Amazon</span></td>
+        <td><span class="badge b-gate">门槛项对等</span></td>
+        <td class="strategy">低</td>
+        <td><span class="impact h-high">高</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP</td>
+        <td class="note"></td>
+      </tr>
+
+      <tr class="section-header"><td colspan="10">▸ 门槛项 &amp; 窄受众 — 需出现，不做 Hero</td></tr>
+
+      <tr>
+        <td class="pri">—</td>
+        <td class="ksp">Turn on Security, Keep Full Speed / Full-Speed Networking with Security Enabled</td>
+        <td class="feature">High-Performance IDS/IPS Protection</td>
+        <td class="spec">IDS/IPS Throughput: 1.8 Gbps</td>
+        <td class="insight">HomeLab 用户明确关注 IDS/IPS 性能差；Reddit 高频讨论<br><span style="color:var(--color-text-tertiary)">来源：Reddit / YouTube</span></td>
+        <td><span class="badge b-diff">差异化优势</span></td>
+        <td class="strategy">低</td>
+        <td><span class="impact h-low">低</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP; HomeLab Prosumer</td>
+        <td class="note">Unifi Ultra 的 IDS/IPS 小于 1Gbps</td>
+      </tr>
+
+      <tr>
+        <td class="pri">—</td>
+        <td class="ksp">Keep Business Always Online — No Downtime with WAN Failover</td>
+        <td class="feature">Multi-WAN Load Balancing with Automatic Failover</td>
+        <td class="spec">Multi-WAN Load Balance；故障恢复时间与竞品持平（约20s）</td>
+        <td class="insight">SMB / MSP 最怕断网跑现场；用户抱怨竞品故障切换约20s<br><span style="color:var(--color-text-tertiary)">来源：Reddit / Amazon</span></td>
+        <td><span class="badge b-gate">门槛项对等</span></td>
+        <td class="strategy">低</td>
+        <td><span class="impact h-mid">中</span></td>
+        <td class="audience">Installer or IT Manager for SMB and MSP</td>
+        <td class="note">⚠️ 避免"无缝切换"表述；故障恢复时间与竞品持平，主动说会被攻击</td>
+      </tr>
+
+      <tr>
+        <td class="pri">—</td>
+        <td class="ksp">Step into Omada Ecosystem</td>
+        <td class="feature">Omada Ecosystem Compatibility</td>
+        <td class="spec">Compatible with Existing Omada APs and Devices</td>
+        <td class="insight">存量 Omada 用户迁移顾虑；新用户无感<br><span style="color:var(--color-text-tertiary)">来源：Amazon / Reddit</span></td>
+        <td><span class="badge b-gate">门槛项对等</span></td>
+        <td class="strategy">低</td>
+        <td>—</td>
+        <td class="audience">Installer or IT Manager for SMB and MSP</td>
+        <td class="note">仅对已有 Omada 设备用户有效，新用户不适用</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="footnote">用户洞察来源：Amazon 产品评论区（竞品1–2星差评高频词）、Reddit（r/homelab、r/Ubiquiti、r/homenetworking）、YouTube 评测视频评论区。三个渠道覆盖真实购买场景和安装场景，比问卷更接近决策时刻。</div>
+</div>
